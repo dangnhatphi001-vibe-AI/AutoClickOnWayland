@@ -4,6 +4,18 @@
 
 [![Rust](https://img.shields.io/badge/Rust-stable-orange)](https://www.rust-lang.org/) [![GTK4](https://img.shields.io/badge/GTK4-libadwaita-blue)](https://gtk.org/) [![Wayland](https://img.shields.io/badge/Wayland-GNOME-green)](https://wayland.freedesktop.org/)
 
+> **English:** AutoClickOnWayland is a single-binary auto click and macro tool for GNOME Wayland, written in Rust with GTK4/libadwaita. It creates a virtual mouse through `/dev/uinput` and reads hotkeys passively through `evdev` — no daemon, no X11 hacks. Three modes (Auto Click, Macro, Hybrid), system tray background mode, customizable hotkeys and JSON profiles.
+
+## Download / Tải về
+
+Bản mới nhất: [GitHub Releases](https://github.com/dangnhatphi001-vibe-AI/AutoClickOnWayland/releases/latest)
+
+- **Debian / Ubuntu:** tải `autoclick-on-wayland_0.1.0_amd64.deb`, cài bằng `sudo apt install ./autoclick-on-wayland_0.1.0_amd64.deb`
+- **Fedora / RHEL:** tải `autoclick-on-wayland-0.1.0-1.x86_64.rpm`, cài bằng `sudo dnf install ./autoclick-on-wayland-0.1.0-1.x86_64.rpm`
+- **AppImage:** tải `AutoClickOnWayland-0.1.0-x86_64.AppImage`, chạy bằng `chmod +x AutoClickOnWayland-0.1.0-x86_64.AppImage && ./AutoClickOnWayland-0.1.0-x86_64.AppImage`
+
+Sau khi cài, thêm user vào nhóm `input` rồi đăng nhập lại: `sudo usermod -aG input $USER`
+
 Ứng dụng auto click và macro **một binary duy nhất (không daemon)** bằng **Rust + GTK4 / libadwaita**, thiết kế riêng cho **GNOME Wayland**.
 
 - Giả lập chuột qua `/dev/uinput` (`ABS_X`/`ABS_Y` cho điểm tọa độ & kéo thả, `REL_X`/`REL_Y` cho click trực tiếp tại vị trí con trỏ hiện tại không làm nhảy chuột).
@@ -109,7 +121,7 @@ Trên Wayland, X11 tool như `xdotool` không điều khiển được cửa s�
 
 - Phiên bản hiện tại: **v0.1.0**
 - Nền tảng mục tiêu: GNOME Wayland trên Ubuntu/Debian
-- Đã đóng gói `.deb` và AppImage trong `dist/` khi build local
+- Đã đóng gói `.deb`, `.rpm` và AppImage, tải tại [GitHub Releases](https://github.com/dangnhatphi001-vibe-AI/AutoClickOnWayland/releases)
 
 ## Giấy phép
 
