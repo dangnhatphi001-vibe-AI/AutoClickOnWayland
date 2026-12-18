@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=AutoClickOnWayland
+Comment=Auto click, macro và kết hợp cho GNOME Wayland dùng uinput & evdev
+Exec=autoclick-on-wayland
+Icon=io.github.phishadow.AutoClickOnWayland
+Terminal=false
+Categories=Utility;GTK;
+StartupWMClass=io.github.phishadow.AutoClickOnWayland
+StartupNotify=true
+Keywords=autoclick;macro;wayland;uinput;evdev;
+Actions=Background;
+
+[Desktop Action Background]
+Name=Chạy nền trong khay hệ thống
+Exec=autoclick-on-wayland --background
